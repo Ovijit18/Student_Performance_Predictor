@@ -1,0 +1,5 @@
+# Extra packages for training locally (not installed on Elastic Beanstalk)
+-r requirements.txt
+seaborn==0.13.2
+xgboost==3.4.1
+catboost==1.2.10
